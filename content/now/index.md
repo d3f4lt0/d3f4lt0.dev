@@ -1,6 +1,6 @@
 ---
 title: Now
-updated: '2026-10-03'
+updated: '2026-11-26'
 ---
 ## Learning
 
